@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+reportlab
+stripe
+sqlalchemy
+python-dotenv
+pydantic
